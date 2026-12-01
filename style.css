@@ -1,0 +1,22 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #0d0818;
+  overflow: hidden;
+}
+
+#game {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Le canvas (740 × 640) est agrandi / réduit pour remplir la fenêtre sans déformation */
+#game canvas {
+  height: min(100vh, calc(100vw * 640 / 740)) !important;
+  width: auto !important;
+  box-shadow: 0 0 40px rgba(255, 90, 180, 0.25);
+  image-rendering: pixelated; /* pixel art net à l'agrandissement */
+}

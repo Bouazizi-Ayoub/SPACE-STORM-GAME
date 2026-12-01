@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Space Storm — Shoot'em up</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+  </head>
+  <body>
+    <div id="game"></div>
+
+    <!-- 1. classe de base et utilitaires -->
+    <script src="src/core/vehicle.js"></script>
+    <script src="src/core/spriteAtlas.js"></script>
+    <script src="src/core/path.js"></script>
+    <script src="src/ia/dna.js"></script>
+    <script src="src/ia/swarmEvolution.js"></script>
+    <script src="src/ia/pilotDNA.js"></script>
+    <script src="src/ia/pilotEvolution.js"></script>
+    <!-- 2. sous-classes de Vehicle : joueur -->
+    <script src="src/joueur/player.js"></script>
+    <script src="src/joueur/optionDrone.js"></script>
+    <script src="src/joueur/playerBullet.js"></script>
+    <script src="src/joueur/homingMissile.js"></script>
+    <!-- 3. sous-classes de Vehicle : ennemis -->
+    <script src="src/ennemis/enemy.js"></script>
+    <script src="src/ennemis/enemyBullet.js"></script>
+    <script src="src/ennemis/kamikaze.js"></script>
+    <script src="src/ennemis/swarmDrone.js"></script>
+    <script src="src/ennemis/scout.js"></script>
+    <script src="src/ennemis/gunship.js"></script>
+    <script src="src/ennemis/guardian.js"></script>
+    <script src="src/ennemis/boss.js"></script>
+    <!-- 4. sous-classes de Vehicle : décor et effets -->
+    <script src="src/ennemis/asteroid.js"></script>
+    <script src="src/joueur/powerUp.js"></script>
+    <script src="src/effets/particle.js"></script>
+    <script src="src/effets/hitSpark.js"></script>
+    <script src="src/effets/scorePopup.js"></script>
+    <script src="src/effets/explosion.js"></script>
+    <script src="src/decor/backdropLayer.js"></script>
+    <script src="src/decor/backdropProp.js"></script>
+    <script src="src/decor/backdrop.js"></script>
+    <!-- 5. orchestration -->
+    <script src="src/core/musicPlayer.js"></script>
+    <script src="src/core/soundFx.js"></script>
+    <script src="src/jeu/waveManager.js"></script>
+    <script src="src/interface/upgradeMenu.js"></script>
+    <script src="src/core/pixelText.js"></script>
+    <script src="src/interface/bestiary.js"></script>
+    <script src="src/interface/hud.js"></script>
+    <script src="src/jeu/game.js"></script>
+    <script src="src/jeu/sketch.js"></script>
+  </body>
+</html>

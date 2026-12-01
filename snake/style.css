@@ -1,0 +1,43 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #0d0818;
+  overflow: hidden;
+  font-family: system-ui, "Segoe UI", sans-serif;
+}
+
+#game {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Le canvas (1100 × 640) est agrandi / réduit pour remplir la fenêtre sans déformation */
+#game canvas {
+  height: min(100vh, calc(100vw * 640 / 1100)) !important;
+  width: auto !important;
+  box-shadow: 0 0 40px rgba(255, 90, 180, 0.25);
+  image-rendering: pixelated; /* pixel art net à l'agrandissement */
+}
+
+/* Lien de retour vers le menu de choix du jeu */
+.back-link {
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  padding: 6px 12px;
+  color: #cfe4ff;
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: none;
+  background: rgba(16, 19, 34, 0.85);
+  border: 1px solid rgba(80, 140, 255, 0.45);
+  border-radius: 6px;
+}
+
+.back-link:hover {
+  background: rgba(80, 140, 255, 0.8);
+  color: #fff;
+}
